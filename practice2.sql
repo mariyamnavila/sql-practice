@@ -290,7 +290,8 @@ SELECT customer_id, sum(total_amount) AS total_spent FROM orders
 GROUP BY customer_id
 HAVING count(customer_id) > 2;
 
-SELECT extract(MONTH FROM order_date),sum(total_amount) FROM orders
+SELECT extract(MONTH FROM order_date) as "month"
+ ,sum(total_amount) FROM orders as total_amount_each_month
 WHERE extract(YEAR FROM order_date) = 2022
-GROUP BY extract(MONTH FROM order_date);
+GROUP BY "month";
  
