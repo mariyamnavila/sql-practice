@@ -1,4 +1,3 @@
--- Active: 1743491384358@@127.0.0.1@5432@ph
 CREATE TABLE varsity_students (
     id SERIAL PRIMARY KEY,
     student_name VARCHAR(50),
